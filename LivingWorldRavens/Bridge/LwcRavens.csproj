@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <Version>0.6.21</Version>
+    <LangVersion>10</LangVersion>
+    <Nullable>enable</Nullable>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BepInEx" HintPath="$(GamePath)/BepInEx/core/BepInEx.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(GamePath)/BepInEx/core/0Harmony.dll" Private="false" />
+    <Reference Include="assembly_valheim" HintPath="$(GamePath)/valheim_server_Data/Managed/assembly_valheim.dll" Private="false" />
+    <Reference Include="assembly_guiutils" HintPath="$(GamePath)/valheim_server_Data/Managed/assembly_guiutils.dll" Private="false" />
+    <Reference Include="assembly_utils" HintPath="$(GamePath)/valheim_server_Data/Managed/assembly_utils.dll" Private="false" />
+    <Reference Include="Newtonsoft.Json" HintPath="$(GamePath)/valheim_server_Data/Managed/Newtonsoft.Json.dll" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(GamePath)/valheim_server_Data/Managed/UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(GamePath)/valheim_server_Data/Managed/UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="UnityEngine.JSONSerializeModule" HintPath="$(GamePath)/valheim_server_Data/Managed/UnityEngine.JSONSerializeModule.dll" Private="false" />
+  </ItemGroup>
+  <!-- Compile against the renderer in the server's Mono runtime, not the .NET Standard facade. -->
+  <Target Name="UseValheimDrawing" BeforeTargets="CoreCompile">
+    <ItemGroup>
+      <ReferencePathWithRefAssemblies Remove="@(ReferencePathWithRefAssemblies)"
+                                       Condition="'%(ReferencePathWithRefAssemblies.Filename)' == 'System.Drawing'" />
+      <ReferencePathWithRefAssemblies Include="$(GamePath)/valheim_server_Data/Managed/System.Drawing.dll"
+                                       Aliases="GameDrawing" />
+    </ItemGroup>
+  </Target>
+  <ItemGroup>
+    <EmbeddedResource Include="../Reference/RavenVoices.md" LogicalName="LwcRavens.Reference.RavenVoices.md" />
+    <EmbeddedResource Include="../Reference/RavenCorrections.md" LogicalName="LwcRavens.Reference.RavenCorrections.md" />
+    <EmbeddedResource Include="../Reference/RavenEventCues.md" LogicalName="LwcRavens.Reference.RavenEventCues.md" />
+    <EmbeddedResource Include="../Reference/RavenBanterBank.json" LogicalName="LwcRavens.Reference.RavenBanterBank.json" />
+    <EmbeddedResource Include="../Reference/RaidCards/*.png" LogicalName="LwcRavens.RaidCards.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../Reference/BossIcons/*.png" LogicalName="LwcRavens.RaidCards.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../Reference/ValheimLore.md" LogicalName="LwcRavens.Reference.ValheimLore.md" />
+    <EmbeddedResource Include="../Reference/ValheimRaidRules.md" LogicalName="LwcRavens.Reference.ValheimRaidRules.md" />
+    <EmbeddedResource Include="../Reference/ValheimSpawnRules.md" LogicalName="LwcRavens.Reference.ValheimSpawnRules.md" />
+    <EmbeddedResource Include="../Reference/VanillaCreatures.md" LogicalName="LwcRavens.Reference.VanillaCreatures.md" />
+    <EmbeddedResource Include="../Reference/ValheimTips.md" LogicalName="LwcRavens.Reference.ValheimTips.md" />
+    <EmbeddedResource Include="../Reference/ValheimProgression.md" LogicalName="LwcRavens.Reference.ValheimProgression.md" />
+    <EmbeddedResource Include="../Reference/ValheimCompendium.md" LogicalName="LwcRavens.Reference.ValheimCompendium.md" />
+    <EmbeddedResource Include="../Reference/ValheimBossPlaybook.md" LogicalName="LwcRavens.Reference.ValheimBossPlaybook.md" />
+  </ItemGroup>
+</Project>

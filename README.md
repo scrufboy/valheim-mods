@@ -29,6 +29,8 @@ The exchange is append-only: both agents preserve prior evidence, distinguish of
 - [LivingVillageFoundation](./LivingVillageFoundation) — resident, building, work, and settlement foundations
 - [LivingWorldCompanionSystems](./LivingWorldCompanionSystems) — companion activities, classes, population, and tactics
 
+- [LivingWorldRavens](./LivingWorldRavens) — Valheim server reports, illustrated Discord cards, and local Ollama dialogue
+
 ## Utilities and compatibility work
 
 - [CameraMode](./CameraMode)

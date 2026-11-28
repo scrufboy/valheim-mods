@@ -1,0 +1,350 @@
+# Authored additions to the existing report variants.
+# Each section names a Discord Connector key. Each following line is one complete alternative.
+
+[Player Join Message]
+Welcome back to the realm of **%WORLD_NAME%**, **%PLAYER_NAME%**.
+🪶 Good to see you here again, **%PLAYER_NAME%**.
+Another visit to **%WORLD_NAME%** begins for **%PLAYER_NAME%**.
+**%WORLD_NAME%** welcomes back a familiar traveler, **%PLAYER_NAME%**.
+**%PLAYER_NAME%** is with us again. Welcome back.
+Welcome again, **%PLAYER_NAME%**. It's good to see a familiar name.
+A familiar name answers the roll in **%WORLD_NAME%**. Welcome back, **%PLAYER_NAME%**.
+**%PLAYER_NAME%** has come back to **%WORLD_NAME%**. Make yourself at home.
+🪶 The watch sees a familiar name. Good to have you back, **%PLAYER_NAME%**.
+**%PLAYER_NAME%** has joined us again in the realm of **%WORLD_NAME%**.
+🪶 Good to see you again, **%PLAYER_NAME%**. Where to this time?
+🪶 **%PLAYER_NAME%** is back. Take a moment to get your bearings, traveler.
+
+[Player Death Message]
+☠️ **%PLAYER_NAME%** fell. Leave room for the next entry.
+☠️ The watch records a fall for **%PLAYER_NAME%**. Take a breath before the road back.
+☠️ **%PLAYER_NAME%** went down. A spare kit and good company might come in handy.
+☠️ Mark a fall for **%PLAYER_NAME%**. The next move can wait a moment.
+☠️ **%PLAYER_NAME%** has fallen. Somebody leave the hearth free.
+☠️ A fall for **%PLAYER_NAME%** goes in the book. Munin leaves the rest of the page open.
+☠️ **%PLAYER_NAME%** fell this watch. If there's a recovery trip, bring a plan.
+☠️ That's a fall for **%PLAYER_NAME%**. No speech from the rafters until they've had a breath.
+☠️ **%PLAYER_NAME%** is down. A little patience now might save another long walk.
+☠️ **%PLAYER_NAME%** fell. Take a moment before you decide how to make the next trip.
+☠️ The watch records a fall for **%PLAYER_NAME%**. We'll leave the next line open.
+
+[Player Leave Message]
+🌒 **%PLAYER_NAME%** signed off. We'll have a place ready when they come through again.
+🌒 **%PLAYER_NAME%** has left the realm. Safe travels past the part of the road we can see.
+🌒 **%PLAYER_NAME%** took their leave. Munin has put a ribbon where the story stopped.
+🌒 The watch sends **%PLAYER_NAME%** off with a nod. Drop back in when it suits you.
+🌒 **%PLAYER_NAME%** called it a day in the realm. Hugin can save his next question.
+🌒 **%PLAYER_NAME%** is away for now. The next hello can wait until they're here to hear it.
+🌒 Safe travels, **%PLAYER_NAME%**. We'll be glad to see you when you return.
+🌒 **%PLAYER_NAME%** has signed off. The next hello can wait for them.
+
+[Player Ping Message]
+📍 **%PLAYER_NAME%** put a ping on the map. You can ask what needs an eye.
+📍 The watch sees a ping from **%PLAYER_NAME%**. An indication is a good start.
+📍 **%PLAYER_NAME%** is pointing something out on the map. Leave the explanation to them.
+📍 **%PLAYER_NAME%** sent a map ping. Hugin can follow a point as well as the next bird.
+📍 Map ping from **%PLAYER_NAME%**. Take a look before you take a guess.
+📍 **%PLAYER_NAME%** has caught the watch's eye with a map ping. Go on, what's out there?
+📍 **%PLAYER_NAME%** marked a place to look. Munin is waiting for the part with words.
+📍 **%PLAYER_NAME%** pinged the map. An excellent argument for getting the map out.
+📍 A point on the map from **%PLAYER_NAME%**. Thought comes after the point, Hugin.
+📍 **%PLAYER_NAME%** sends a map ping. Anybody nearby can ask what it's for.
+📍 Map signal from **%PLAYER_NAME%**. Hugin has the direction. Munin would like the reason.
+📍 **%PLAYER_NAME%** has the watch's attention on the map. What should we look for?
+📍 **%PLAYER_NAME%** pinged the map. Have a look if you're nearby.
+📍 A map ping from **%PLAYER_NAME%**. What should we look for?
+
+[Player Shout Message]
+**%PLAYER_NAME%** calls over\n\n**%SHOUT%**
+Hold a moment. **%PLAYER_NAME%** shouts\n\n**%SHOUT%**
+From **%PLAYER_NAME%**, a shout for the hall\n\n**%SHOUT%**
+The watch catches **%PLAYER_NAME%** calling out\n\n**%SHOUT%**
+**%PLAYER_NAME%** has a shout for whoever's listening\n\n**%SHOUT%**
+A shout comes in from **%PLAYER_NAME%**\n\n**%SHOUT%**
+**%PLAYER_NAME%** raises a call\n\n**%SHOUT%**
+**%PLAYER_NAME%** shouts to the realm\n\n**%SHOUT%**
+Hugin turns an ear to **%PLAYER_NAME%**\n\n**%SHOUT%**
+Take a second. **%PLAYER_NAME%** is calling\n\n**%SHOUT%**
+**%PLAYER_NAME%** puts a shout on the wind\n\n**%SHOUT%**
+**%PLAYER_NAME%** speaks up across the hall\n\n**%SHOUT%**
+The ravens relay a shout from **%PLAYER_NAME%**\n\n**%SHOUT%**
+**%PLAYER_NAME%** calls at full voice\n\n**%SHOUT%**
+Through to the watch, a shout from **%PLAYER_NAME%**\n\n**%SHOUT%**
+**%PLAYER_NAME%** comes through loud\n\n**%SHOUT%**
+**%PLAYER_NAME%** gets the watch's ear\n\n**%SHOUT%**
+**%PLAYER_NAME%** raises their voice to be heard\n\n**%SHOUT%**
+The hall's listening, **%PLAYER_NAME%**\n\n**%SHOUT%**
+A shout to pass along from **%PLAYER_NAME%**\n\n**%SHOUT%**
+**%PLAYER_NAME%** puts a little wind behind these words\n\n**%SHOUT%**
+Over to **%PLAYER_NAME%**, who calls out\n\n**%SHOUT%**
+**%PLAYER_NAME%** has the watch for a shout\n\n**%SHOUT%**
+All ears on **%PLAYER_NAME%**'s shout\n\n**%SHOUT%**
+**%PLAYER_NAME%** calls for an ear\n\n**%SHOUT%**
+The watch passes along **%PLAYER_NAME%**'s shout\n\n**%SHOUT%**
+**%PLAYER_NAME%** sends a call up to the rafters\n\n**%SHOUT%**
+One shout from **%PLAYER_NAME%**, word for word\n\n**%SHOUT%**
+A shout reaches the hall from **%PLAYER_NAME%**\n\n**%SHOUT%**
+Let **%PLAYER_NAME%**'s shout through\n\n**%SHOUT%**
+The shout in the hall is from **%PLAYER_NAME%**\n\n**%SHOUT%**
+**%PLAYER_NAME%** speaks up for the watch to hear\n\n**%SHOUT%**
+**%PLAYER_NAME%** lets a shout go across the realm\n\n**%SHOUT%**
+Munin passes along **%PLAYER_NAME%**'s shout\n\n**%SHOUT%**
+**%PLAYER_NAME%** calls out so the words carry\n\n**%SHOUT%**
+A full-voiced call from **%PLAYER_NAME%** reaches the birds\n\n**%SHOUT%**
+**%PLAYER_NAME%** makes a call that carries\n\n**%SHOUT%**
+Give **%PLAYER_NAME%** an ear\n\n**%SHOUT%**
+
+[Player First Join Message]
+🪶 Welcome to **%WORLD_NAME%**, **%PLAYER_NAME%**. It's good to mark your first arrival.
+First arrival recorded for **%PLAYER_NAME%** in the realm of **%WORLD_NAME%**.
+We're glad to see you here for the first time, **%PLAYER_NAME%**.
+**%PLAYER_NAME%** has come to **%WORLD_NAME%** for a first visit. Well met.
+The watch welcomes **%PLAYER_NAME%** on their first recorded visit to **%WORLD_NAME%**.
+First time here, **%PLAYER_NAME%**. A warm welcome from the watch.
+A new name on this realm's roll. Welcome to **%WORLD_NAME%**, **%PLAYER_NAME%**.
+Glad you've joined us, **%PLAYER_NAME%**. This is your first recorded arrival here.
+Welcome in, **%PLAYER_NAME%**. You're taking your first steps in the realm of **%WORLD_NAME%**.
+There's a new name in the realm's book. Good to meet you here, **%PLAYER_NAME%**.
+🪶 Well met, **%PLAYER_NAME%**. This is the first time we've called your arrival in **%WORLD_NAME%**.
+**%PLAYER_NAME%** has a first entry in the record of **%WORLD_NAME%**. Welcome in.
+A first visit brings **%PLAYER_NAME%** to the realm of **%WORLD_NAME%**. Glad you're here.
+We're pleased to welcome **%PLAYER_NAME%** to **%WORLD_NAME%** for the first time.
+First arrival on the board for **%PLAYER_NAME%**. Welcome to the realm.
+🪶 First visit here, **%PLAYER_NAME%**. We hope you find a place to your liking.
+🪶 Welcome to the realm, **%PLAYER_NAME%**. Pick a road that makes you curious.
+🪶 A first visit from **%PLAYER_NAME%**. There's room in the story for whatever you find.
+
+[Player First Death Message]
+☠️ **%PLAYER_NAME%** has a first recorded fall. That's one line in a much larger book.
+☠️ First fall in the realm for **%PLAYER_NAME%**. Take a moment before setting out again.
+☠️ The watch marks **%PLAYER_NAME%**'s first fall. Make the next plan a different one.
+☠️ **%PLAYER_NAME%** fell for the first time here. The hall can wait for what happens next.
+☠️ **%PLAYER_NAME%** joins the realm's record of first falls. The entry is short. The story has room.
+☠️ A first fall goes beside **%PLAYER_NAME%** in the book. Ask before sending company.
+☠️ The realm saw **%PLAYER_NAME%** fall for the first time. The fire's still there for a pause.
+☠️ First fall on record, **%PLAYER_NAME%**. Hugin will save his speech for later.
+☠️ **%PLAYER_NAME%** has taken a first spill here. No ballad until the traveler wants one.
+☠️ Munin notes a first fall for **%PLAYER_NAME%**. He has no shortage of blank pages.
+☠️ **%PLAYER_NAME%**'s first fall is recorded. Whoever can lend a hand should offer one.
+☠️ First fall for **%PLAYER_NAME%** in this realm. There's time to choose the way back.
+☠️ **%PLAYER_NAME%** fell for a first time here. One mark will cover it.
+☠️ The watch has its first fall for **%PLAYER_NAME%**. Save the arguments about tactics for the next plan.
+☠️ First recorded fall for **%PLAYER_NAME%**. Spare gear, a clear route, and a calm head all travel well.
+☠️ **%PLAYER_NAME%** went down for the first time in the realm. Leave a little space next to the name.
+☠️ First recorded fall for **%PLAYER_NAME%**. The realm's got more than one road to try.
+☠️ **%PLAYER_NAME%** has fallen for the first time here. Breathe, then think about the way back.
+
+[Player First Leave Message]
+🌒 **%PLAYER_NAME%** has finished their first visit to the realm. There's room by the fire next time.
+🌒 That's the first farewell for **%PLAYER_NAME%**. I wonder which road they'll try on a return.
+🌒 **%PLAYER_NAME%** has taken leave after a first look around. Bon voyage from the watch.
+🌒 The first visit has ended for **%PLAYER_NAME%**. Munin puts the bookmark in gently.
+🌒 Safe travels, **%PLAYER_NAME%**. Your first visit is in the book whenever you want to pick up the story.
+🌒 **%PLAYER_NAME%** has stepped out after their first visit. Hugin has a question saved for another time.
+🌒 From the realm, a first farewell to **%PLAYER_NAME%**. Come back when the road suits you.
+🌒 **%PLAYER_NAME%** has signed off after a first visit. The watch has space for a second.
+🌒 The first page for **%PLAYER_NAME%** closes for now. The next one's theirs whenever they want it.
+🌒 **%PLAYER_NAME%** takes their first leave of the realm. No need to hurry the next hello.
+🌒 First farewell to **%PLAYER_NAME%**. The hall can keep a warm corner in mind.
+🌒 Munin marks the end of **%PLAYER_NAME%**'s first visit. That page will be easy to find again.
+🌒 **%PLAYER_NAME%** has left after their first visit. May the next road be worth asking about.
+🌒 End of the first visit for **%PLAYER_NAME%**. May the road out be quiet and the road back be good.
+🌒 A first goodbye from the watch to **%PLAYER_NAME%**. We'll hear the next part whenever there's a next part to tell.
+🌒 **%PLAYER_NAME%** has left the realm after a first visit. Hugin is already halfway through a question for later.
+🌒 **%PLAYER_NAME%** rounds off a first visit. The next chapter can hold its place.
+🌒 A first farewell to **%PLAYER_NAME%**. Take care until the road brings you back.
+🌒 **%PLAYER_NAME%** has finished their first visit. There's always another page.
+
+[Player First Ping Message]
+📍 First recorded map ping from **%PLAYER_NAME%**. A point begins the conversation nicely.
+📍 **%PLAYER_NAME%** pointed to the map for the first time on the watch. What's worth a look?
+📍 **%PLAYER_NAME%** sent a first map ping. Hugin is poised to ask why.
+📍 The map hears from **%PLAYER_NAME%** for the first time. A point, and space for an explanation.
+📍 **%PLAYER_NAME%** put a first ping on the map. Anybody know what they're showing us?
+📍 Map watch has a first signal from **%PLAYER_NAME%**. Out with the map, in with the question.
+📍 **%PLAYER_NAME%** has a first ping in the record. Munin wants the story when somebody has it.
+📍 **%PLAYER_NAME%** made their first map ping here. Paper would have taken longer.
+📍 First map signal from **%PLAYER_NAME%**. That gets an eye before it gets an opinion.
+📍 **%PLAYER_NAME%** caught the watch with a first map ping. There's a good place to start looking.
+📍 First ping on the realm map from **%PLAYER_NAME%**. Who has context to go with it?
+📍 **%PLAYER_NAME%** has sent a first point across the map. Hugin is successfully staring in a direction.
+📍 The watch logs **%PLAYER_NAME%**'s first map ping. Hold the grand theories for a moment.
+📍 **%PLAYER_NAME%** tried the map signal for the first time on record. A little mark can spare a long description.
+📍 A first call for attention on the map from **%PLAYER_NAME%**. Tell us what the dot means if you want company.
+📍 **%PLAYER_NAME%** has given the watch its first map ping from them. The next word is theirs.
+📍 **%PLAYER_NAME%** sent their first map ping on record. The rest of the story is theirs.
+📍 First map ping here from **%PLAYER_NAME%**. The watch is looking.
+
+[Player First Shout Message]
+A first shout carries over from **%PLAYER_NAME%**\n\n**%SHOUT%**
+**%PLAYER_NAME%** raises the hall's first shout from them\n\n**%SHOUT%**
+First time we've heard **%PLAYER_NAME%** call out like this\n\n**%SHOUT%**
+The watch has a new voice. **%PLAYER_NAME%** sends a first shout\n\n**%SHOUT%**
+Here's **%PLAYER_NAME%**, making their first shout heard\n\n**%SHOUT%**
+**%PLAYER_NAME%** puts a first call on the wind\n\n**%SHOUT%**
+Make room for a first shout from **%PLAYER_NAME%**\n\n**%SHOUT%**
+A first recorded call from **%PLAYER_NAME%** comes through\n\n**%SHOUT%**
+First call from **%PLAYER_NAME%** on this watch's record\n\n**%SHOUT%**
+**%PLAYER_NAME%** makes a first shout for the book\n\n**%SHOUT%**
+**%PLAYER_NAME%** sends their first shout our way\n\n**%SHOUT%**
+A first shout from **%PLAYER_NAME%** comes through loud\n\n**%SHOUT%**
+The watch takes notice. First shout from **%PLAYER_NAME%**\n\n**%SHOUT%**
+**%PLAYER_NAME%** has a first shout to pass along\n\n**%SHOUT%**
+Munin hears the first recorded shout from **%PLAYER_NAME%**\n\n**%SHOUT%**
+Hugin turns an ear to a first shout from **%PLAYER_NAME%**\n\n**%SHOUT%**
+**%PLAYER_NAME%** makes a first shout across the hall\n\n**%SHOUT%**
+Here's the first shout the book has for **%PLAYER_NAME%**\n\n**%SHOUT%**
+Give an ear to **%PLAYER_NAME%**'s first shout\n\n**%SHOUT%**
+**%PLAYER_NAME%** calls out in a first recorded shout\n\n**%SHOUT%**
+The first shout of record from **%PLAYER_NAME%** is in\n\n**%SHOUT%**
+One for the book. **%PLAYER_NAME%** sends a first shout\n\n**%SHOUT%**
+**%PLAYER_NAME%** has something to say at full voice for the first time here\n\n**%SHOUT%**
+Ears open. A first shout from **%PLAYER_NAME%**\n\n**%SHOUT%**
+The watch logs a first shout from **%PLAYER_NAME%**\n\n**%SHOUT%**
+**%PLAYER_NAME%** makes a first call to anyone listening\n\n**%SHOUT%**
+**%PLAYER_NAME%**'s first shout here gets an ear from the rafters\n\n**%SHOUT%**
+A shout debuts in the record for **%PLAYER_NAME%**\n\n**%SHOUT%**
+Here's **%PLAYER_NAME%**'s first shout for the hall to hear\n\n**%SHOUT%**
+The ravens catch a first shout from **%PLAYER_NAME%**\n\n**%SHOUT%**
+**%PLAYER_NAME%** makes the watch a first shout to carry\n\n**%SHOUT%**
+**%PLAYER_NAME%** has a first recorded call for the hall\n\n**%SHOUT%**
+**%PLAYER_NAME%** takes a first turn at shouting\n\n**%SHOUT%**
+**%PLAYER_NAME%** puts a first shout in the watch book\n\n**%SHOUT%**
+A first shout rises from **%PLAYER_NAME%**\n\n**%SHOUT%**
+**%PLAYER_NAME%** makes a first shout across the watch\n\n**%SHOUT%**
+The realm hears a first shout from **%PLAYER_NAME%**\n\n**%SHOUT%**
+First shout recorded. **%PLAYER_NAME%** takes it from here\n\n**%SHOUT%**
+The watch puts a name to a first shout, **%PLAYER_NAME%**\n\n**%SHOUT%**
+**%PLAYER_NAME%** gives the hall a first full-voiced call\n\n**%SHOUT%**
+**%PLAYER_NAME%** makes a first shout worth an ear\n\n**%SHOUT%**
+First shout from **%PLAYER_NAME%**. Clear the air a moment\n\n**%SHOUT%**
+First shout on record for **%PLAYER_NAME%**. Take the floor\n\n**%SHOUT%**
+**%PLAYER_NAME%** gives the watch a first shout to relay\n\n**%SHOUT%**
+
+[Server Launch Message]
+⏳ **%WORLD_NAME%** is starting up. The watch is waiting for the ready signal.
+The realm has begun its startup. Keep the welcome in reserve a moment longer.
+⏳ The call has gone out to start **%WORLD_NAME%**. We'll have word again when it's ready.
+Startup is under way for the realm of **%WORLD_NAME%**.
+The realm's startup has begun. Give it a little time to come up.
+⏳ Watch for the next call. **%WORLD_NAME%** is still starting.
+The watch has the opening signal for **%WORLD_NAME%**. The ready signal comes next.
+**%WORLD_NAME%** is launching. Hold for the world to finish loading.
+Startup is in progress. The realm is getting itself ready for the next watch.
+⏳ **%WORLD_NAME%** is coming up. Give the opening call a moment to do its work.
+The path to the realm starts here. Wait for **%WORLD_NAME%** to finish coming up.
+The realm of **%WORLD_NAME%** has started its opening routine. We'll keep watch.
+Startup has begun. There's time to get your map the right way up.
+**%WORLD_NAME%** is starting to load. The welcome can wait on the ready notice.
+⏳ Opening call from the watch. Stand by for **%WORLD_NAME%**.
+We're on the first step of starting the realm. Hold for the next notice.
+**%WORLD_NAME%** is on its way up. We've marked the start in the log.
+There's a start to report in **%WORLD_NAME%**. Give it a moment to finish.
+Startup is under way in the realm. We'll leave the door to the ready signal.
+⏳ First call for **%WORLD_NAME%**. The world still has to finish loading.
+The watch is following the startup of **%WORLD_NAME%**. One note at a time.
+The process has started for **%WORLD_NAME%**. We'll call it ready when it is.
+Getting **%WORLD_NAME%** started. This is the opening bell.
+The realm is beginning its startup. Keep an ear out for the next report.
+⏳ The watch stirs in **%WORLD_NAME%**. Give the realm a moment to start.
+🪶 **%WORLD_NAME%** is starting up. Hugin can go first with the waiting.
+
+[Server Started Message]
+🪶 **%WORLD_NAME%** has finished loading. The watch is open.
+The world is loaded and the watch has its view of **%WORLD_NAME%** again.
+**%WORLD_NAME%** has come up. The opening watch is under way.
+The realm of **%WORLD_NAME%** has loaded. Welcome from the watch.
+World loading is complete for **%WORLD_NAME%**. We'll take it from here.
+🪶 **%WORLD_NAME%** is up. The world has finished loading.
+The ready signal has come through for the realm of **%WORLD_NAME%**.
+**%WORLD_NAME%** has crossed the starting line. World loading is complete.
+Ready on the realm's side. **%WORLD_NAME%** has finished loading.
+**%WORLD_NAME%** is up and the watch has taken its perch.
+We've marked **%WORLD_NAME%** ready in the realm's log.
+World ready in **%WORLD_NAME%**. The next page of the watch is open.
+Good news from the watch. **%WORLD_NAME%** has loaded.
+🪶 World ready. The realm of **%WORLD_NAME%** is standing again.
+The world has finished coming up. Well met from **%WORLD_NAME%**.
+**%WORLD_NAME%** has loaded. The ravens are ready for the next call.
+There's the ready call from **%WORLD_NAME%**. The realm has come up.
+The watch has its opening view. **%WORLD_NAME%** is loaded.
+**%WORLD_NAME%** is loaded and ready. Well met, travelers.
+The waiting is over on the realm's side. **%WORLD_NAME%** has loaded.
+The loading watch is complete. Welcome to **%WORLD_NAME%**.
+Ready call recorded for **%WORLD_NAME%**. The next move belongs to the realm.
+**%WORLD_NAME%** has made it through startup. Good to have the realm before us.
+🪶 **%WORLD_NAME%** has finished loading. Here begins our watch.
+🪶 **%WORLD_NAME%** has loaded. Plans big and small may now be heard by the hearth.
+**%WORLD_NAME%** has loaded. A look around is as good a start as any.
+
+[Server Stop Message]
+**%WORLD_NAME%** has begun to close. The watch will sign off when it is down.
+The stop has been requested for the realm of **%WORLD_NAME%**.
+The realm is going through its closing steps. There'll be word at the end.
+Watch notice for **%WORLD_NAME%**. The server is stopping.
+Closing is under way in **%WORLD_NAME%**. Take care if you're still in the realm.
+We've received the closing signal for **%WORLD_NAME%**.
+**%WORLD_NAME%** is on its way down. The watch is still on the last line.
+The realm has begun to wind down. We'll mark the finish when it comes.
+**%WORLD_NAME%** is stopping. A final notice will follow the close.
+A word from the watch. The realm of **%WORLD_NAME%** has started closing.
+We'll keep watch through the shutdown of **%WORLD_NAME%**.
+The stop is in progress in **%WORLD_NAME%**. We'll leave the last word to the finish.
+The closing bell is sounding for **%WORLD_NAME%**. Shutdown is under way.
+The watch is at the start of closing. **%WORLD_NAME%** is stopping.
+**%WORLD_NAME%** is winding down. Wait for the close to complete.
+The realm of **%WORLD_NAME%** is starting its shutdown routine.
+We're on the last stretch in **%WORLD_NAME%**. The realm is closing.
+Closing call for **%WORLD_NAME%**. We'll keep the sign-off in reserve.
+**%WORLD_NAME%** has reached the closing part of the watch.
+We've marked the start of shutdown for **%WORLD_NAME%**.
+The realm is on its way to a close. **%WORLD_NAME%** is still in the stop sequence.
+**%WORLD_NAME%** is beginning to shut down. Thanks for bearing with the watch.
+The call to close **%WORLD_NAME%** has gone out. We'll keep watch until it finishes.
+The watch is following the close of **%WORLD_NAME%**. The final bell is still to come.
+🕯️ **%WORLD_NAME%** is closing. Take a moment to finish what you're doing.
+The watch in **%WORLD_NAME%** is winding down. Safe travels when you go.
+
+[Server Shutdown Message]
+🕯️ **%WORLD_NAME%** has finished shutting down. Fare well from the watch.
+The realm of **%WORLD_NAME%** is closed. Thanks for sharing the watch.
+Shutdown is complete for **%WORLD_NAME%**. We can put down the horn.
+**%WORLD_NAME%** is down. That's the closing word from the watch.
+We've marked the end of the watch for **%WORLD_NAME%**.
+🕯️ Shutdown complete. The realm of **%WORLD_NAME%** is at rest.
+The closing call is confirmed for **%WORLD_NAME%**. Take care until next time.
+The watch has put a full stop by **%WORLD_NAME%**. The server is down.
+**%WORLD_NAME%** has shut down. We'll leave the next line for another watch.
+The realm's shutdown has finished. This is the sign-off for **%WORLD_NAME%**.
+🕯️ The last bell for **%WORLD_NAME%** has sounded. The server is stopped.
+**%WORLD_NAME%** is stopped. That's all from this watch.
+The server for **%WORLD_NAME%** is down. Be well, travelers.
+There's the final word from **%WORLD_NAME%**. Shutdown is complete.
+The watch can sign off. **%WORLD_NAME%** has finished shutting down.
+**%WORLD_NAME%** is closed now. Thanks for spending time in the realm.
+🕯️ Closed for this watch. **%WORLD_NAME%** has shut down.
+The closing steps for **%WORLD_NAME%** are complete. Fare well.
+One last note from the watch. The realm of **%WORLD_NAME%** has stopped.
+**%WORLD_NAME%** has reached the end of the watch. The server is closed.
+The shutdown has finished in **%WORLD_NAME%**. We'll save the next greeting for another watch.
+It's a proper close for the realm of **%WORLD_NAME%**. The server has stopped.
+The last line is in. **%WORLD_NAME%** is down.
+**%WORLD_NAME%** has finished its stop. The watch is signing off.
+🕯️ **%WORLD_NAME%** has closed. Farewell from both birds.
+🪶 The realm of **%WORLD_NAME%** is closed. The next watch can take its time.
+
+[Server New Day Message]
+📅 **Day %DAY_NUMBER%** has begun in the realm of **%WORLD_NAME%**.
+📅 **Day %DAY_NUMBER%** is now on the record for **%WORLD_NAME%**.
+📅 **Day %DAY_NUMBER%**. We've turned the page in **%WORLD_NAME%**.
+📅 **Day %DAY_NUMBER%** begins. There's room in the book for whatever follows.
+📅 **Day %DAY_NUMBER%**. The day count has moved on in the realm.
+📅 **Day %DAY_NUMBER%** is under way. Here's to a road worth the walk.
+📅 **Day %DAY_NUMBER%**. A new entry in the calendar for **%WORLD_NAME%**.
+📅 **Day %DAY_NUMBER%** opens in **%WORLD_NAME%**. What goes on the page is up to the realm.
+📅 **Day %DAY_NUMBER%** begins in **%WORLD_NAME%**. Pick a road worth getting a little lost on.
+📅 **Day %DAY_NUMBER%** in **%WORLD_NAME%**. A clear plan is welcome. A change of mind is, too.
+
+[Server Saved Message]
+📜 **%WORLD_NAME%** has been saved. There's room in the book for what comes next.
+🪶 Save complete for **%WORLD_NAME%**. Munin's got the record. Hugin's free to speculate about supper.
