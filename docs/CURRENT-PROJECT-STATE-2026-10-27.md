@@ -115,3 +115,9 @@ These refs share their complete prerequisite history. They remain separate from
 Compiled DLLs, licensed or derived audio, private configurations, logs, telemetry,
 videos, profile backups, game assemblies, third-party packages and personal paths
 are not source deliverables and are intentionally absent.
+
+## Ravens 0.6.21 — 2026-11-28
+
+- **INSTALLED** — 0.6.17 was backed up before installing Ravens 0.6.21 and its appended Connector phrases on Devin’s dedicated realm. Existing Connector settings and artwork were verified against the backup.
+- **OFFLINE-TESTED** — Dialogue rotation, portal attribution, exact shout formatting, and boss and raid cards passed. The bank contains 31 categories with 50 pairs each, spanning 36 event routes.
+- **UNKNOWN** — A fresh portal crossing and an Xbox shout still need live verification. See [the source pull request](https://github.com/scrufboy/valheim-mods/pull/8).
