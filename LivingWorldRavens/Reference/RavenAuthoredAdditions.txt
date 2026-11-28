@@ -1,0 +1,331 @@
+# Authored Raven additions
+# Each heading is a Connector configuration key. Each following line is one complete alternative.
+
+[Server Saved Message]
+🪶 **%WORLD_NAME%** is saved. *I have left a margin for whatever Hugin remembers later...*
+📜 I’ve filed the latest pages of **%WORLD_NAME%**. **Hugin**, “probably” is a note, not a date.
+🕯️ Save complete in **%WORLD_NAME%**.\n\n**Munin** · “Let the ink cool. There’s no hurry to turn this page.”
+**%WORLD_NAME%** is saved. *Odin can ask for a report or a song. He cannot expect the same document.*
+🪶 The record of **%WORLD_NAME%** is current.\n\n**Hugin** · “In order?”\n**Munin** · “By date. By dignity would take longer.”
+🪨 **%WORLD_NAME%** is saved. I gave the loose pages a stone to sit under. Even memory needs ballast.
+The save for **%WORLD_NAME%** is in. *A saga should have somewhere to come back to...*
+📚 Another save for **%WORLD_NAME%**.\n\n**Munin** · “Hugin can remember the high points. I keep track of the spaces between.”
+**%WORLD_NAME%** is saved. Hugin called that a short entry. I told him he’s welcome to proofread it.
+📜 The latest save for **%WORLD_NAME%** is filed. *If Odin asks how long it took, refer him to the small print.*
+**%WORLD_NAME%** is saved.\n\n**Hugin** · “Is that all?”\n**Munin** · “For the record, yes. For the world, hardly.”
+🪶 Save complete in **%WORLD_NAME%**. I marked this page with a feather. Hugin is suddenly very concerned about the supply.
+**%WORLD_NAME%** is saved. *Even a plain account is worth something when you need to find your place again.*
+📜 I have the save for **%WORLD_NAME%**. Tomorrow can have its own troubles.
+**%WORLD_NAME%** is saved. If the next chapter goes sideways, I at least know where this one ends.
+🕯️ **%WORLD_NAME%** is saved. Hugin asked whether a silence counts as an entry. It does when he asks.
+The record is current in **%WORLD_NAME%**. *Mímir can keep his well. I prefer my notes dry.*
+**%WORLD_NAME%** is saved.\n\n**Hugin** · “Shall I carry the record?”\n**Munin** · “Only as far as you can remember where you set it.”
+🍂 The save for **%WORLD_NAME%** is in. I don’t bind every leaf into the saga. I do keep the ones we may need.
+**%WORLD_NAME%** is saved. The quill can rest. We own two wings each and ought to put them to some use.
+🪶 **%WORLD_NAME%** is saved. *The short version is in ink. The long version can buy its own mead.*
+Save complete in **%WORLD_NAME%**. I can hold a page and still leave a talon free to turn it.
+📜 **%WORLD_NAME%** is saved. *The best place for a loose end is somewhere I can find it tomorrow.*
+**%WORLD_NAME%** is saved.\n\n**Munin** · “One decent record will do. We can adorn it when Hugin has stopped offering titles.”
+
+[Server New Day Message]
+📅 **Day %DAY_NUMBER%** in **%WORLD_NAME%**. 🌤️ *We’ll see what daylight makes of our plans...*
+📅 **Day %DAY_NUMBER%**. **Hugin** · “Does a new day grant a new excuse?” **Munin** · “You may use one you’ve never used before.”
+📅 **Day %DAY_NUMBER%** in **%WORLD_NAME%**. Make your plans while breakfast still seems like the easy part.
+📅 **Day %DAY_NUMBER%**. 🪶 I’ve marked the date. Leave me room for the part nobody can predict.
+📅 **Day %DAY_NUMBER%** in **%WORLD_NAME%**. *The sun gets up without a speech. We could learn from that.*
+📅 **Day %DAY_NUMBER%**. **Hugin** · “What’s worth a flight today?” **Munin** · “Something worth flying back from.”
+📅 **Day %DAY_NUMBER%** in **%WORLD_NAME%**. 🌅 If you’re making a promise to the day, make it one your boots can keep.
+📅 **Day %DAY_NUMBER%**. *I’ll give the day a title when it earns one...*
+📅 **Day %DAY_NUMBER%** in **%WORLD_NAME%**. The first light is enough to see by. Grand plans can wait for the second cup.
+📅 **Day %DAY_NUMBER%**. **Munin** · “A fresh date goes neatly at the top. The rest is where you lot give me trouble.”
+📅 **Day %DAY_NUMBER%** in **%WORLD_NAME%**. 🧭 Pick a direction with a thought for the way home.
+📅 **Day %DAY_NUMBER%**. *If neither bird speaks first, can we count it as a peaceful morning?*
+📅 **Day %DAY_NUMBER%** in **%WORLD_NAME%**. The first thing to settle is whether your plans require a boat.
+📅 **Day %DAY_NUMBER%**. 🌤️ **Hugin** · “That sky looks promising.” **Munin** · “Promise it nothing until you’ve had a look at the ground.”
+📅 **Day %DAY_NUMBER%** in **%WORLD_NAME%**. I know how much day there is. What you spend it on is your affair.
+📅 **Day %DAY_NUMBER%**. 🕯️ *The light’s turned. Shall we take the watch outside?*
+📅 **Day %DAY_NUMBER%** in **%WORLD_NAME%**. Find a little work you can call finished by sundown.
+📅 **Day %DAY_NUMBER%**. **Munin** · “New date, same Allfather. You take the morning report, Hugin.”
+📅 **Day %DAY_NUMBER%** in **%WORLD_NAME%**. *Something may happen worth cross-checking. I’m already looking forward to it.*
+📅 **Day %DAY_NUMBER%**. 🌅 Dawn arrives early enough to make a raven wonder how many excuses humans need.
+
+[Player Leave Message]
+🌒 **%PLAYER_NAME%** takes their leave. *I’ll listen for your return above the wind...*
+🪶 Farewell, **%PLAYER_NAME%**. We can pick up the talk whenever you’re back.
+**%PLAYER_NAME%** has left **%WORLD_NAME%**. **Munin** · “The next word can be yours when you come back.”
+🌒 Safe travels, **%PLAYER_NAME%**. We’ll have time for the rest another watch.
+**%PLAYER_NAME%** has gone for now.\n\n**Hugin** · “Do we save the seat?”\n**Munin** · “We were going to anyway.”
+🕯️ Rest easy, **%PLAYER_NAME%**. *You’ll get a word from me when you return. A short one, if Hugin keeps still.*
+**%PLAYER_NAME%**, until the next watch. I’ll know to look up when I hear you.
+🌒 **%PLAYER_NAME%** leaves the realm. There’ll be time to catch up when you come back.
+Farewell, **%PLAYER_NAME%**. **Hugin** · “If you have a story next time, I’ll hear it from the beginning.”
+🪶 **%PLAYER_NAME%** steps out. *I can leave a question unfinished until you’re ready to answer it...*
+Goodbye for now, **%PLAYER_NAME%**. I’ll wait to spend the good greeting on you.
+**%PLAYER_NAME%** has left the realm.\n\n**Munin** · “Let them go in peace. We know how to say hello when they’re back.”
+🌒 **%PLAYER_NAME%**, the conversation can keep. Take the evening for yourself.
+The watch says farewell to **%PLAYER_NAME%**. *We’ll listen for that name again...*
+🪶 Until we see you, **%PLAYER_NAME%**. Come back when it suits you. We can manage the silence.
+**%PLAYER_NAME%** has taken leave. My best line will wait until it has someone to land on.
+🌒 Farewell, **%PLAYER_NAME%**. **Munin** · “We can leave a little space on the page for you.”
+**%PLAYER_NAME%**, good going. I will keep a thought for when the two of us meet again.
+🕯️ **%PLAYER_NAME%** leaves the watch. *There’s no need to finish the story in one sitting.*
+**%PLAYER_NAME%** has left.\n\n**Hugin** · “Shall I send them off?”\n**Munin** · “A word will do. Save the ruckus for their return.”
+🌒 Until another day, **%PLAYER_NAME%**. You can tell us where to begin when we see you.
+**%PLAYER_NAME%** takes their leave. If I have a new joke when you’re back, please pretend it took me all evening.
+🪶 **%PLAYER_NAME%**, off with you. *I’ll listen for your laugh next time.*
+Farewell, **%PLAYER_NAME%**. **Munin** · “Hugin can stand the watch. I can keep your place in the tale.”
+🌒 **%PLAYER_NAME%** has signed off. Whatever comes next can wait for whoever’s there to tell it.
+**%PLAYER_NAME%**, the watch bids you farewell. You’re welcome to interrupt the birds when you return.
+**%PLAYER_NAME%** has left **%WORLD_NAME%**. *The next time we see you is worth leaving a little breath for...*
+🪶 See you another watch, **%PLAYER_NAME%**. Hugin won’t know what to do with the last word.
+🌒 **%PLAYER_NAME%** is away. **Munin** · “A good sendoff is shorter than a bad song. Farewell.”
+Farewell, **%PLAYER_NAME%**. If you catch me talking to myself next time, hear me out before you tell Hugin.
+
+[Player First Leave Message]
+🌒 **%PLAYER_NAME%**, that’s your first visit in the book. *I’ll be listening for your return...*
+**%PLAYER_NAME%** has finished their first visit. Nobody needs to explain the ending yet.
+🪶 Farewell, **%PLAYER_NAME%**. Next time I can greet you by name without asking Hugin.
+**%PLAYER_NAME%** takes leave after a first visit.\n\n**Hugin** · “How was it?”\n**Munin** · “Give them the courtesy of asking when they’re back.”
+🌒 Until another watch, **%PLAYER_NAME%**. One visit is plenty to start a story.
+**%PLAYER_NAME%** has left after their first visit. *I have one page to start with, and as many blank ones as we need.*
+🕯️ Your first visit is on record, **%PLAYER_NAME%**. The next hello is yours whenever you want it.
+Farewell after your first watch here, **%PLAYER_NAME%**. You can save introductions for somewhere that needs them.
+🪶 **%PLAYER_NAME%** leaves after a first visit. **Munin** · “I know the name now. The story can take its time.”
+🌒 **%PLAYER_NAME%**, that was your first visit to **%WORLD_NAME%**. *Until we meet again...*
+**%PLAYER_NAME%** has finished a first visit. We can skip the formalities the next time.
+First visit logged for **%PLAYER_NAME%**. **Hugin** · “Can I say goodbye?” **Munin** · “Yes. Remarkably, that’s all you have to say.”
+🌒 Farewell, **%PLAYER_NAME%**. That was the first visit of its kind. The next can be altogether different.
+**%PLAYER_NAME%** leaves after the first visit. *I’ll hold on to the name. There’s no need to take down a prophecy.*
+🪶 A good road to you, **%PLAYER_NAME%**. We’ve met once. Save your best tale for the second time.
+**%PLAYER_NAME%** has left after their first watch. I’ll put a mark where we got to.
+🌒 **%PLAYER_NAME%** ends their first visit. **Munin** · “A name in the book. A place for the next word.”
+Until the next hello, **%PLAYER_NAME%**. May your first sendoff be the calmest thing the birds do today.
+🕯️ **%PLAYER_NAME%**, your first visit has ended. We’ll know whose return we’re waiting for.
+First visit complete for **%PLAYER_NAME%**. *I’ll stop at the first page tonight...*
+🌒 **%PLAYER_NAME%** takes leave after their first visit. If you come back with questions, I can lend you Hugin.
+**%PLAYER_NAME%** has signed off after their first visit.\n\n**Munin** · “A beginning is enough to remember without inventing the rest.”
+🪶 Farewell for now, **%PLAYER_NAME%**. You get to decide what to make of the second visit.
+**%PLAYER_NAME%**, your first visit is done. *We’ll see what the next one brings when you return.*
+🌒 First watch over for **%PLAYER_NAME%**. Safe going. We’ll keep the second greeting short.
+
+[Player Join Message]
+🪶 **%PLAYER_NAME%** returns. *I know that name well enough to say it before Hugin does.*
+**%PLAYER_NAME%** has joined **%WORLD_NAME%** again. We can dispense with the ceremony and get to the good part.
+**%PLAYER_NAME%** is back.\n\n**Hugin** · “Shall we tell them what they missed?”\n**Munin** · “Let them decide whether they missed it.”
+🌤️ Welcome back, **%PLAYER_NAME%**. You can have the first word. I’ve had several already.
+Well met again, **%PLAYER_NAME%**. We’ve been saving the useful interruptions.
+**%PLAYER_NAME%** comes back to the realm. *There’s a small pleasure in a greeting with no introduction attached.*
+🪶 Back again, **%PLAYER_NAME%**. **Munin** · “I don’t need a fresh page to know who that is.”
+**%PLAYER_NAME%** rejoins the realm. Hugin has a question. I told him it has to survive until you say hello.
+Welcome back, **%PLAYER_NAME%**. Whatever you came to do, the birds can be persuaded to mind their own branches.
+**%PLAYER_NAME%** returns to **%WORLD_NAME%**. *I’d say we agreed on the best way to greet you. We did agree on your name.*
+**%PLAYER_NAME%** is here again. **Hugin** · “Fancy a different view today?” **Munin** · “Fancy letting them decide?”
+🧭 There you are, **%PLAYER_NAME%**. You get to choose whether this is a new chapter or a continuation.
+Glad to see your name again, **%PLAYER_NAME%**. I can say that much without consulting the record.
+🪶 **%PLAYER_NAME%** is back. *Hugin, a greeting is allowed to be shorter than the flight you took to think of it.*
+Well met, **%PLAYER_NAME%**. If the birds seem familiar, that’s because we managed to stay birds.
+**%PLAYER_NAME%** rejoins **%WORLD_NAME%**. The watch gains a familiar name.
+Back among us, **%PLAYER_NAME%**. **Munin** · “One ordinary hello is a fine thing. Try it, Hugin.”
+**%PLAYER_NAME%** has returned. You’ll pardon the birds if we save the grand entrance for someone who needs directions.
+🪶 **%PLAYER_NAME%** returns. *No account due. I’ll take a hello in lieu of a speech.*
+**%PLAYER_NAME%**, welcome back.\n\n**Hugin** · “Will they remember us?”\n**Munin** · “We are being very loud about it.”
+**%PLAYER_NAME%** has joined again. If we pose as part of the landscape, you might get a moment’s peace.
+Welcome back to **%WORLD_NAME%**, **%PLAYER_NAME%**. *The only thing I need from a return is somebody returning.*
+🪶 There’s **%PLAYER_NAME%** again. I like a familiar name with room for an unfamiliar story.
+
+[Player First Join Message]
+🪶 Well met, **%PLAYER_NAME%**. That’s the first time your name has reached this watch.
+**%PLAYER_NAME%** is here for a first visit. Have a look around. The birds are allowed to wait.
+Welcome to **%WORLD_NAME%**, **%PLAYER_NAME%**. *You owe the ravens no introduction beyond your name.*
+**%PLAYER_NAME%** joins for the first time. **Hugin** · “Can I give them directions?” **Munin** · “Ask if they want any.”
+🌤️ Welcome, **%PLAYER_NAME%**. The first thing worth finding is somewhere you’d be glad to return to.
+**%PLAYER_NAME%** arrives for a first visit. *A newcomer is entitled to a moment before the world asks anything.*
+🧭 First visit for **%PLAYER_NAME%**. Don’t let anyone hand you their entire map before you’ve put both feet down.
+Well met, **%PLAYER_NAME%**. **Munin** · “Let me learn the name first. Hugin can dream up the title later.”
+**%PLAYER_NAME%** has arrived in **%WORLD_NAME%**.\n\n**Hugin** · “Shall I tell them about us?”\n**Munin** · “One greeting, then see if they’ve asked.”
+🪶 A first hello to **%PLAYER_NAME%**. You’re welcome to make your own sense of the place.
+Welcome on your first visit, **%PLAYER_NAME%**. A little food and an idea of where home is never hurt a beginner.
+**%PLAYER_NAME%** is here for the first time. *This is where the old bird offers a single piece of advice and forgets the other twelve.*
+🌿 Welcome, **%PLAYER_NAME%**. Start wherever the light and your curiosity take you.
+**%PLAYER_NAME%** has arrived for a first visit. We can remember the opening without pretending to know how it ends.
+Well met in **%WORLD_NAME%**, **%PLAYER_NAME%**. **Hugin** · “Ask me anything.” **Munin** · “You are allowed to wait until you have a question.”
+🪶 First visit recorded for **%PLAYER_NAME%**. *Your first choice can be something as small as which way to face.*
+Greetings, **%PLAYER_NAME%**. The bird who offers to know everything goes by Hugin.
+**%PLAYER_NAME%** makes a first visit. Have a good look. I’ll leave the first description in your hands.
+🧭 Welcome, **%PLAYER_NAME%**. You’re allowed to find the best spot without taking the longest route.
+**%PLAYER_NAME%** has joined for the first time. **Munin** · “Welcome. I thought I’d show Hugin that one word can do it.”
+Well met, **%PLAYER_NAME%**. *I’ve heard longer names, but I can’t recall a better reason to hear a new one.*
+🪶 **%PLAYER_NAME%** arrives on a first visit to **%WORLD_NAME%**. Our business here is to see how you make it yours.
+
+[Player Death Message]
+☠️ **%PLAYER_NAME%** fell. *Give yourself a moment before you make the same run again...*
+☠️ **%PLAYER_NAME%** is down. **Hugin** · “Do we go back for the gear?” **Munin** · “Feed them first. Then ask who can cover the route.”
+☠️ **%PLAYER_NAME%** has fallen. No tale needs a second stumble for the sake of a quicker ending.
+☠️ **%PLAYER_NAME%**, take a breath. There’s time to decide which way back is safest.
+☠️ **%PLAYER_NAME%** fell in **%WORLD_NAME%**. *A companion beside you will do more good than an impatient bird above you.*
+☠️ **%PLAYER_NAME%** is down. **Munin** · “Get your footing first. We can talk about the rest of it later.”
+☠️ **%PLAYER_NAME%** has fallen. If you’re going back, give yourself room to get out again.
+☠️ **%PLAYER_NAME%** fell.\n\n**Hugin** · “Shall I lead the way?”\n**Munin** · “Ask whether they’d rather have someone with a shield.”
+☠️ **%PLAYER_NAME%**, that was a hard turn. *There’s no shame in asking for a second pair of boots beside yours.*
+☠️ **%PLAYER_NAME%** is down. Spare gear can earn its keep on the way back.
+☠️ **%PLAYER_NAME%** has fallen. **Munin** · “It’s a good time to ask for help. Less good to let pride answer.”
+☠️ **%PLAYER_NAME%** fell. If a return portal is handy, check where it lets you out before you rush through.
+☠️ **%PLAYER_NAME%** is down. A rescue route should include the bit where you both get back.
+☠️ **%PLAYER_NAME%** has fallen. *We can leave the grand interpretation to Odin. You have enough to think about.*
+☠️ **%PLAYER_NAME%** fell.\n\n**Hugin** · “Are they going back?”\n**Munin** · “Let them answer. A bird can afford to wait.”
+☠️ **%PLAYER_NAME%**, we saw you fall. We can keep our opinions to ourselves until you’ve got your feet under you.
+☠️ **%PLAYER_NAME%** is down. If your friends are near, give them a chance to make the approach easier.
+☠️ **%PLAYER_NAME%** has fallen. *Eat before you set out if you can. Courage is famously poor rations.*
+☠️ **%PLAYER_NAME%** fell. You need the fewest hazards between you and the place you mean to reach.
+☠️ **%PLAYER_NAME%** is down. **Hugin** · “Can I help?” **Munin** · “If they ask. Start by giving them a moment.”
+☠️ **%PLAYER_NAME%** has fallen. If the tombstone is waiting, it can wait a little longer while you make a plan.
+☠️ **%PLAYER_NAME%** fell. *I know what to put in the record. I will leave the recovery in better hands.*
+☠️ **%PLAYER_NAME%** is down in **%WORLD_NAME%**. The best way back might be a different way round.
+☠️ **%PLAYER_NAME%** has fallen. Save the retelling for a place with seats and a fire.
+
+[Player First Death Message]
+☠️ First recorded fall for **%PLAYER_NAME%**. I’ll put it down plainly and leave room for the recovery.
+☠️ **%PLAYER_NAME%** has fallen for the first time on our watch. *You can come back to this at your own pace.*
+☠️ **%PLAYER_NAME%**, that’s the first fall I have in the book. You get to write the rest.
+☠️ First fall for **%PLAYER_NAME%**.\n\n**Hugin** · “Should we tell them what to do?”\n**Munin** · “Ask what they need first.”
+☠️ **%PLAYER_NAME%** fell for the first time recorded here. Take food and a backup plan if you’re heading back.
+☠️ First recorded death for **%PLAYER_NAME%**. *You don’t have to prove anything to the patch of ground that caught you.*
+☠️ **%PLAYER_NAME%** has fallen on our watch for the first time. If it’s rough out there, ask someone to go with you.
+☠️ First recorded fall for **%PLAYER_NAME%**. **Munin** · “A line in the journal hardly sums up a person.”
+☠️ **%PLAYER_NAME%** fell for the first time recorded here. Think about where you’ll regroup before you think about how fast you can run.
+☠️ First fall on record, **%PLAYER_NAME%**. *A good meal and a different approach are allowed.*
+☠️ **%PLAYER_NAME%**, our first record of a fall. We can do the talking later.
+☠️ **%PLAYER_NAME%** has their first recorded death in **%WORLD_NAME%**. A teammate can cover the approach if you’d rather go back together.
+☠️ First recorded fall for **%PLAYER_NAME%**. **Hugin** · “That seems a mean thing to remember.” **Munin** · “I can remember the rest, too.”
+☠️ **%PLAYER_NAME%** has fallen for the first time on record. *Get warm, get fed, and give yourself a chance at a better return.*
+☠️ **%PLAYER_NAME%**, first fall in our record. The next decision can be as simple as asking for company.
+☠️ First fall recorded for **%PLAYER_NAME%**. You’ll get better directions from a patient friend than from a frantic sprint.
+☠️ **%PLAYER_NAME%** has fallen on our watch for the first time. If you need a moment, let the rest of us take it with you.
+☠️ First recorded death for **%PLAYER_NAME%**. **Munin** · “I have the date. You deal with the part that matters.”
+☠️ **%PLAYER_NAME%** fell for the first time in our record. *When you go back, give yourself a way home from there.*
+☠️ First fall noted for **%PLAYER_NAME%**. Ask what’s still dangerous before you charge into the same spot.
+☠️ **%PLAYER_NAME%** has a first fall on record. I’ll leave room to remember what you do next.
+☠️ First recorded fall in **%WORLD_NAME%** for **%PLAYER_NAME%**. We can save the saga for after you’re back.
+
+[Player Ping Message]
+📍 **%PLAYER_NAME%** marked a spot. **Hugin** · “Something to see?” **Munin** · “That’s a fair question. Leave it at that.”
+📍 A mark from **%PLAYER_NAME%**. If this calls for a companion, say what sort.
+🧭 **%PLAYER_NAME%** put a point on the map. *A dot is a fine beginning for directions.*
+📍 **%PLAYER_NAME%** points something out. Ask before you bring half the realm.
+📍 Map mark by **%PLAYER_NAME%**.\n\n**Hugin** · “How far?”\n**Munin** · “Let them finish giving directions.”
+📍 **%PLAYER_NAME%** drew our attention to a spot. I’ll put away the theory until there’s a reason for it.
+🧭 There’s a point from **%PLAYER_NAME%**. The next useful question is whether they want us following.
+📍 **%PLAYER_NAME%** made a mark. *We can all agree where to look before anyone decides what’s there.*
+📍 **%PLAYER_NAME%** marked the map. **Hugin** · “Leave something for me to spot.” **Munin** · “Start with the mark.”
+🪶 **%PLAYER_NAME%** has marked a spot. A little explanation could save the ravens a very large circle.
+📍 **%PLAYER_NAME%** points. Is that a place to rally, a warning, or simply worth remembering?
+📍 A point on the map from **%PLAYER_NAME%**. *I can remember something without deciding what it means.*
+🧭 **%PLAYER_NAME%** marked the map. Tell Hugin if he’s supposed to look down or fly there.
+📍 **%PLAYER_NAME%** has placed a mark. The map knows where. The person may know why.
+📍 A map mark from **%PLAYER_NAME%**. **Munin** · “We have an address for the question now.”
+📍 **%PLAYER_NAME%** wants eyes on a spot. We have four between us. Ask only if you need all four.
+
+[Player First Ping Message]
+📍 First recorded mark from **%PLAYER_NAME%**. A place to start looking, if you need company.
+📍 **%PLAYER_NAME%** marked the map for the first time on our watch. *I’ll keep the point. You can supply the reason.*
+🧭 First map mark for **%PLAYER_NAME%**. **Hugin** · “Is that where we go?” **Munin** · “It might be where we don’t. Ask.”
+📍 **%PLAYER_NAME%** has made their first recorded map mark. A good way to say “over here” without shouting.
+📍 First mark filed for **%PLAYER_NAME%**. We can leave the place a mystery until we’ve heard more.
+🪶 **%PLAYER_NAME%** just put their first recorded point on the map. *I like a direction with a name attached.*
+📍 First map mark here from **%PLAYER_NAME%**. Hugin may start guessing once he learns to do it quietly.
+📍 **%PLAYER_NAME%** marked a spot for the first time on record. Tell us if it’s meant for the whole party.
+📍 First point for **%PLAYER_NAME%**. **Munin** · “Even a small mark can keep an argument about directions short.”
+📍 **%PLAYER_NAME%** has their first map mark in the record. What should we make of it?
+🧭 First recorded point from **%PLAYER_NAME%**. *Do we follow it with our eyes or our feet?*
+📍 **%PLAYER_NAME%** marked their first spot on our watch. A dot takes less explaining than Hugin usually does.
+📍 First map mark from **%PLAYER_NAME%**.\n\n**Hugin** · “I can fly ahead.”\n**Munin** · “Wait to see if you’re invited.”
+📍 **%PLAYER_NAME%**, first mark noted. The birds can hold the point while you explain the plan.
+📍 **%PLAYER_NAME%** has made their first map mark here. Now we know which part of the map the question is about.
+🪶 First point in the book for **%PLAYER_NAME%**. *That’s not a promise of treasure, Hugin.*
+📍 First recorded map mark by **%PLAYER_NAME%**. Tell us whether it’s worth taking the long route.
+📍 **%PLAYER_NAME%** made their first mark for the record. **Munin** · “One point. So far, admirably clear.”
+🧭 **%PLAYER_NAME%** marked a first spot on the map. There’s no need to give it a grand name just yet.
+📍 A first mark from **%PLAYER_NAME%**. We can let the map hold still while Hugin decides what he thinks.
+📍 **%PLAYER_NAME%**, first map mark recorded. *Let us know if you want anyone to make use of it.*
+📍 First map point noted for **%PLAYER_NAME%**. Hugin has already leaned far enough over the map to fall in.
+
+[Server Launch Message]
+⏳ **%WORLD_NAME%** is starting. I’ll tell you when the watch can begin.
+🪶 The realm of **%WORLD_NAME%** is waking. *A little patience suits even the birds...*
+**%WORLD_NAME%** is loading.\n\n**Hugin** · “Can I call them in?”\n**Munin** · “When there’s somewhere to call them into.”
+🕯️ A new watch is getting ready in **%WORLD_NAME%**.
+**%WORLD_NAME%** is starting. A good moment to remember what you meant to do first.
+⏳ Preparing **%WORLD_NAME%**. **Munin** · “I like to have a world ready before I greet its people.”
+**%WORLD_NAME%** is waking. *Hugin, keep the greeting at hand a little longer.*
+🪶 Getting **%WORLD_NAME%** ready for another watch. Stand by.
+**%WORLD_NAME%** is starting up. The ravens can keep themselves occupied until it’s ready.
+⏳ Loading **%WORLD_NAME%**. **Hugin** · “There’s time for one rehearsal.” **Munin** · “There’s a use for silence, too.”
+**%WORLD_NAME%** is opening for the next watch. Wait for the all-clear.
+🕯️ **%WORLD_NAME%** is waking. Hold the speeches until we have daylight enough to read them.
+**%WORLD_NAME%** is starting. *The first report today will be readiness. Then we can get to the interesting parts.*
+⏳ The realm of **%WORLD_NAME%** is coming around. We’ll speak up when it’s ready.
+Preparing the next watch in **%WORLD_NAME%**. **Munin** · “I have the book. Hugin has the impatience.”
+🪶 **%WORLD_NAME%** is loading. Take a moment now while taking one costs nothing.
+Starting **%WORLD_NAME%**. *Even a raven checks what it’s about to land on...*
+⏳ **%WORLD_NAME%** is waking. Save your good hello for the other side of the wait.
+
+[Server Started Message]
+🪶 **%WORLD_NAME%** is ready. The watch can begin.
+**%WORLD_NAME%** has loaded. **Hugin** · “Now?” **Munin** · “Now.”
+**%WORLD_NAME%** is open. *A good day to let people tell us what matters.*
+🌤️ The realm of **%WORLD_NAME%** is ready for travelers.
+**%WORLD_NAME%** has loaded. We have a world and nowhere in particular to tell you to go.
+🕯️ **%WORLD_NAME%** is open for the next watch. Well met.
+**%WORLD_NAME%** is ready.\n\n**Hugin** · “What shall we ask first?”\n**Munin** · “Whether anyone wants a question.”
+🪶 **%WORLD_NAME%** has loaded. *I can give you a greeting without charging you a story.*
+The watch begins in **%WORLD_NAME%**. Head out when you’re ready.
+**%WORLD_NAME%** is open. Take a little food before your plans get ambitious.
+🌤️ **%WORLD_NAME%** is ready. **Munin** · “The first useful report is complete. The rest is up to the realm.”
+**%WORLD_NAME%** has loaded. *On days like this, my best advice is to go see for yourself.*
+🧭 **%WORLD_NAME%** is open. Start where you know the way back.
+The realm of **%WORLD_NAME%** is ready. Welcome to a watch with nothing written in it yet.
+**%WORLD_NAME%** is loaded. Hugin can stop asking for the word and start looking for something to say.
+🪶 **%WORLD_NAME%** is ready. *Odin can have his report after there’s something to put in it.*
+**%WORLD_NAME%** is open for play. The first greetings belong to whoever gets there.
+🕯️ **%WORLD_NAME%** has loaded. We’re ready when you are.
+
+[Server Stop Message]
+🕯️ **%WORLD_NAME%** is closing for this watch. Find a good place to leave off.
+**%WORLD_NAME%** is shutting down. Put a mark where you want to pick up next time.
+**%WORLD_NAME%** is stopping.\n\n**Hugin** · “One more question?”\n**Munin** · “One less, if you can manage it.”
+🌒 The closing watch has begun in **%WORLD_NAME%**. Bring the evening to a good stopping place.
+**%WORLD_NAME%** is shutting down. *I’ll keep the ending short while you make ready.*
+🪶 **%WORLD_NAME%** is stopping. Let whoever needs it have the last word.
+The realm of **%WORLD_NAME%** is closing. If your business can wait, this is a good time to let it.
+**%WORLD_NAME%** is stopping for now. **Munin** · “Put down the quill, Hugin. You can fly with us.”
+🕯️ Shutdown underway in **%WORLD_NAME%**. Save your next good idea for the next watch.
+**%WORLD_NAME%** is closing. Give your companions time to say what they still need to say.
+🌒 **%WORLD_NAME%** is stopping. *There’s a kind of wisdom in knowing where to stop a chapter.*
+Closing the watch in **%WORLD_NAME%**. Carry the unfinished thought with you if it’s worth keeping.
+**%WORLD_NAME%** is shutting down. **Hugin** · “Shall we finish the story?” **Munin** · “We can wait for the people in it.”
+🪶 **%WORLD_NAME%** is closing for now. Say your farewells while there’s still a moment.
+**%WORLD_NAME%** is stopping. The next watch can have the work the present one is leaving.
+🕯️ The realm of **%WORLD_NAME%** is shutting down. *We’ll call a halt and leave the goodbyes to their owners.*
+**%WORLD_NAME%** is closing. I’ll leave enough room for one quiet word.
+🌒 **%WORLD_NAME%** is stopping for this watch. Until the next gathering.
+
+[Server Shutdown Message]
+🕯️ **%WORLD_NAME%** has closed. *Until the next watch...*
+**%WORLD_NAME%** is shut down. We’ll have time to speak again when it opens.
+🌒 The watch has ended in **%WORLD_NAME%**. Farewell, travelers.
+**%WORLD_NAME%** has gone quiet.\n\n**Hugin** · “Do we tell one last story?”\n**Munin** · “Save it. We’ll have listeners next time.”
+🪶 **%WORLD_NAME%** has shut down. I’ll leave the next word for whoever comes back first.
+The realm of **%WORLD_NAME%** is closed. Good going until we meet again.
+**%WORLD_NAME%** has shut down. *Nothing more to report this watch. That has a pleasant sound.*
+🕯️ **%WORLD_NAME%** is closed. **Munin** · “Take the night. I have the line where we stopped.”
+**%WORLD_NAME%** has closed. The watch can rest until the world is ready again.
+🌒 **%WORLD_NAME%** has stopped. We can go our own ways until the next hello.
+The watch is over in **%WORLD_NAME%**. *I’ll hear the rest when there’s someone here to tell it.*
+**%WORLD_NAME%** is closed. Hugin, you can stop looking for an ending. We have one.
+🪶 **%WORLD_NAME%** has shut down. Farewell from both the birds.
+**%WORLD_NAME%** is closed for now. **Munin** · “Keep whatever thought is worth coming back for.”
+🕯️ The realm of **%WORLD_NAME%** has shut down. The next story can wait until it has a world again.
+**%WORLD_NAME%** has closed. *I’ll leave the last of the ink for a date I don’t know yet.*
+🌒 **%WORLD_NAME%** has stopped. Safe going until the next time.
+**%WORLD_NAME%** is shut down. The watch is yours to step away from now.
+🪶 The watch in **%WORLD_NAME%** is ended. We’ll hear each other another day.
